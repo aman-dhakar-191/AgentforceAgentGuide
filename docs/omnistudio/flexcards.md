@@ -16,6 +16,24 @@ The course tours a sample card built for Orders.
 `recordId`, fetch, then add fields such as `{Account.AccountName}`. Add a blank
 state, and activate the card.
 
+| Data source setting | Course sample |
+| --- | --- |
+| Type | Data Mapper (`FetchAccountDetailsFromOrder`) |
+| Input Map | `OrderId` = `{recordId}` |
+| Test parameter | An Order Id |
+| Fields | `{AccountName}`, `{AccountNumber}`, `{Phone}`, `{Industry}` |
+
+Data source types include Integration Procedure, Data Mapper, SOQL, SOSL, Apex,
+REST and Streaming.
+
+| Feature | Use |
+| --- | --- |
+| States | Different layouts by condition, including a blank state |
+| Conditional style | For example, red when priority is High |
+| Width 1–12 | Grid columns |
+| Repeat options | One card per record |
+| Event Listener | Refresh after a form saves |
+
 ## 12. Put it on the Account page
 
 [Original lesson 12](https://omnistudio-from-scratch.netlify.app/#lesson-12)
@@ -29,3 +47,9 @@ state, and activate the card.
 
 If the component shows "Insufficient permissions", as in the course's lesson 14
 screenshot, check your user's permission sets.
+
+| Activation level | Applies to |
+| --- | --- |
+| Org Default | All Account pages unless overridden |
+| App Default | One app |
+| App, Record Type and Profile | The most specific combination |
