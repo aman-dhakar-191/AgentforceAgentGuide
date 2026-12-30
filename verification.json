@@ -19,5 +19,37 @@
 
   "actions/apex-with-custom-lightning-types": {
     "verified": false
+  },
+
+  "omnistudio/overview": {
+    "exempt": true
+  },
+
+  "omnistudio/foundations": {
+    "exempt": true
+  },
+
+  "omnistudio/data-mappers": {
+    "exempt": true
+  },
+
+  "omnistudio/integration-procedures": {
+    "exempt": true
+  },
+
+  "omnistudio/omniscripts": {
+    "exempt": true
+  },
+
+  "omnistudio/flexcards": {
+    "exempt": true
+  },
+
+  "omnistudio/rules-and-deployment": {
+    "exempt": true
+  },
+
+  "omnistudio/references": {
+    "exempt": true
   }
 }

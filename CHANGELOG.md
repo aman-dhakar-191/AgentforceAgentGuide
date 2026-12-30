@@ -10,6 +10,8 @@ run against a real org, **Fixed** for corrections.
 ## Unreleased
 
 ### Added
+- **OmniStudio** section — study notes for a 15-lesson path, with links to the
+  original course and a references page. Not tested in an org.
 - **Actions Backed by Apex** — invocable methods, input/output name binding,
   writing descriptions the agent reasons over, `filter_from_agent` and
   `is_displayable`, supported types, security and governor limits, common
